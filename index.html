@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ứng dụng Trắc nghiệm - Quizizz Style</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Màn hình bắt đầu -->
+        <div id="start-screen" class="screen active">
+            <h1 class="title">Trắc nghiệm Quản lý Yêu cầu Phần mềm</h1>
+            <p class="subtitle">Sẵn sàng thử thách kiến thức của bạn? Nhấn bắt đầu ngay!</p>
+            <button id="start-btn" class="btn primary">Bắt đầu</button>
+        </div>
+
+        <!-- Màn hình câu hỏi -->
+        <div id="quiz-container" class="screen">
+            <div class="quiz-header">
+                <div class="progress">
+                    Câu <span id="question-number"></span> / <span id="total-questions"></span>
+                </div>
+                <div class="score">
+                    Điểm: <span id="score">0</span>
+                </div>
+            </div>
+            <div class="question-box">
+                <h2 id="question-text"></h2>
+            </div>
+            <div id="options" class="options-grid"></div>
+            <button id="check-btn" class="btn primary">Kiểm tra</button>
+            <button id="next-btn" class="btn primary hidden">Câu tiếp theo</button>
+        </div>
+
+        <!-- Màn hình kết quả -->
+        <div id="result-screen" class="screen">
+            <h1 class="title">Hoàn thành bài trắc nghiệm!</h1>
+            <p class="result-text">
+                Điểm số của bạn: <span id="final-score"></span> / <span id="total-possible"></span>
+            </p>
+            <button id="restart-btn" class="btn primary">Làm lại</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
